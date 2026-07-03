@@ -1,0 +1,25 @@
+[package]
+name = "carbon-review"
+version = "0.1.2"
+edition = "2024"
+description = "C++ code reviewer that runs in your terminal"
+license = "MIT"
+repository = "https://github.com/BABYB0I/carbon"
+homepage = "https://github.com/BABYB0I/carbon"
+readme = "README.md"
+keywords = ["cpp", "code-review", "tui", "terminal"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+reqwest = { version = "0.13.4", features = ["json", "blocking"] }
+serde = { version = "1.0.228", features = ["derive"] }
+ratatui = "0.30.2"
+crossterm = "0.29.0"
+serde_json = "1.0.150"
+walkdir = "2.5.0"
+ignore = "0.4.27"
+anyhow = "1.0.103"
+comrak = "0.53.0"
+toml = "1.1.2"
+clap = { version = "4.6.1", features = ["derive"] }
+dirs = "6.0.0"
